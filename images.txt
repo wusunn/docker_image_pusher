@@ -1,6 +1,7 @@
-sharelatex/sharelatex:6.3.1
-mongo:8.0
-redis:7.4
+portainer/portainer-ce:2.45.3
+#sharelatex/sharelatex:6.3.1
+#mongo:8.0
+#redis:7.4
 # caddy:2.11
 # vikunja/vikunja:2.7.0
 # tduckcloud/tduck-platform:latest
