@@ -1,4 +1,5 @@
-portainer/portainer-ce:2.45.3
+neosmemo/memos:26.11.2
+#portainer/portainer-ce:2.45.3
 #sharelatex/sharelatex:6.3.1
 #mongo:8.0
 #redis:7.4
